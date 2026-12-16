@@ -943,3 +943,4 @@ timestamp,tanker_count,confidence_score,cloud_flag,lat,lon,source
 2026-12-15T00:25:07.101853+00:00,5,1.0,False,35.9,-5.3,simulation
 2026-12-16T01:52:19.382798+00:00,5,0.4738,False,35.9,-5.3,simulation
 2026-12-16T16:39:46.255193+00:00,9,1.0,False,35.9,-5.3,simulation
+2026-12-16T23:44:04.808634+00:00,8,1.0,False,35.9,-5.3,simulation
